@@ -1,0 +1,1 @@
+{"name":"lazy","version":"1.0.0","description":"Lazy iterables from scratch","type":"module","scripts":{"test":"node --test src/**/*.test.js"}}
